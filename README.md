@@ -27,6 +27,37 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 
 ---
 
+## Live Suite Snapshot
+
+<!-- SAHL-METRICS:START -->
+| Sahl Apps Suite | Public Projects | Total Stars | Latest Active Repo | Auto-Synced (UTC) |
+| :---: | :---: | :---: | :---: | :---: |
+| **18 apps** | **21 repos** | **3** | [**SahlVoice**](https://github.com/AliSherif1309/SahlVoice) (`2026-12-19`) | `2026-12-19` |
+<!-- SAHL-METRICS:END -->
+
+---
+
+## Flagship Sahl Apps Spotlight
+
+<div align="center">
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/AliSherif1309/SahlAdhan"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AliSherif1309&repo=SahlAdhan&bg_color=091E18&title_color=E5BC54&icon_color=E5BC54&text_color=E6F4EF&border_color=0B5D4B&border_radius=12" width="100%" alt="SahlAdhan" /></a></td>
+    <td width="50%"><a href="https://github.com/AliSherif1309/SahlMaps"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AliSherif1309&repo=SahlMaps&bg_color=091E18&title_color=E5BC54&icon_color=E5BC54&text_color=E6F4EF&border_color=0B5D4B&border_radius=12" width="100%" alt="SahlMaps" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/AliSherif1309/SahlVoice"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AliSherif1309&repo=SahlVoice&bg_color=091E18&title_color=E5BC54&icon_color=E5BC54&text_color=E6F4EF&border_color=0B5D4B&border_radius=12" width="100%" alt="SahlVoice" /></a></td>
+    <td width="50%"><a href="https://github.com/AliSherif1309/SahlBookmarks"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AliSherif1309&repo=SahlBookmarks&bg_color=091E18&title_color=E5BC54&icon_color=E5BC54&text_color=E6F4EF&border_color=0B5D4B&border_radius=12" width="100%" alt="SahlBookmarks" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/AliSherif1309/SahlTasks"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AliSherif1309&repo=SahlTasks&bg_color=091E18&title_color=E5BC54&icon_color=E5BC54&text_color=E6F4EF&border_color=0B5D4B&border_radius=12" width="100%" alt="SahlTasks" /></a></td>
+    <td width="50%"><a href="https://github.com/AliSherif1309/SahlTV-Launcher"><img src="https://github-readme-stats.vercel.app/api/pin/?username=AliSherif1309&repo=SahlTV-Launcher&bg_color=091E18&title_color=E5BC54&icon_color=E5BC54&text_color=E6F4EF&border_color=0B5D4B&border_radius=12" width="100%" alt="SahlTV-Launcher" /></a></td>
+  </tr>
+</table>
+</div>
+
+---
+
 ## Live GitHub Analytics
 
 <div align="center">
@@ -58,7 +89,7 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 
 </details>
 
-<details open>
+<details>
 <summary><strong>Communication & Phone (4 apps)</strong></summary>
 
 | App | What it does | Stack |
@@ -132,13 +163,14 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 ## Recently Updated Public Projects
 
 <!-- RECENT-PROJECTS:START -->
-| Project | Latest push (UTC) |
-| --- | --- |
-| [SahlTV-Launcher](https://github.com/AliSherif1309/SahlTV-Launcher) — Sahl TV - a fast, ad-free home screen \(launcher\) for Android TV / Mi TV | 2026-11-15 |
-| [TrueQibla-Android](https://github.com/AliSherif1309/TrueQibla-Android) — True Qibla - Android Qibla compass that checks itself for magnetic interference | 2026-11-14 |
-| [Aly\_ASTE\_Forms](https://github.com/AliSherif1309/Aly_ASTE_Forms) | 2026-11-14 |
-| [ppt-channel-files](https://github.com/AliSherif1309/ppt-channel-files) | 2026-11-14 |
-| [aly\_WA\_support](https://github.com/AliSherif1309/aly_WA_support) | 2026-11-14 |
+| Project | Language | Latest Push (UTC) |
+| :--- | :---: | :---: |
+| [**SahlVoice**](https://github.com/AliSherif1309/SahlVoice) — A calm, ad-free voice keyboard for mixed Arabic and English dictation with Gemini and Groq. | `Kotlin` | `2026-12-19` |
+| [**SahlBookmarks**](https://github.com/AliSherif1309/SahlBookmarks) — A lightweight, offline-first Share-to-Save inbox for Android in Arabic and English. | `Kotlin` | `2026-12-19` |
+| [**SahlTasks**](https://github.com/AliSherif1309/SahlTasks) — A calm, offline, ad-free task and habit manager for Android in Arabic and English. | `Kotlin` | `2026-12-18` |
+| [**SahlPhone**](https://github.com/AliSherif1309/SahlPhone) — Sahl Phone · سهل للهاتف — Calm bilingual dialer, call screen & smart T9 search. Part of the Sahl Apps family. | `Kotlin` | `2026-12-17` |
+| [**SahlMessages**](https://github.com/AliSherif1309/SahlMessages) — Sahl Messages · سهل للرسائل — Calm, ad-free SMS & messaging app in Arabic and English. Part of the Sahl Apps… | `Kotlin` | `2026-12-17` |
+| [**SahlContacts**](https://github.com/AliSherif1309/SahlContacts) — Sahl Contacts · سهل لجهات الاتصال — Fast, ad-free contacts with Arabic-smart search, vault & favorites widget… | `Kotlin` | `2026-12-16` |
 <!-- RECENT-PROJECTS:END -->
 
 <sub>This section refreshes automatically from public GitHub repository activity.</sub>
