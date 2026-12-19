@@ -1,23 +1,20 @@
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;!-- Animated Emerald &amp; Gold Wave Header --&gt;
-&lt;img src=&quot;https://capsule-render.vercel.app/api?type=waving&amp;color=0:071612,50:0B5D4B,100:091E18&amp;height=210&amp;section=header&amp;text=Aly%20Sherif&amp;fontSize=56&amp;fontColor=E5BC54&amp;fontAlignY=38&amp;desc=Biomedical%20Engineer%20%C2%B7%20Creator%20of%20Sahl%20Apps%20%C2%B7%20Doha%2C%20Qatar&amp;descSize=16&amp;descColor=E6F4EF&amp;descAlignY=60&amp;animation=fadeIn&quot; width=&quot;100%&quot; alt=&quot;Aly Sherif Header Banner&quot; /&gt;
+<!-- Animated Emerald & Gold Wave Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071612,50:0B5D4B,100:091E18&height=210&section=header&text=Aly%20Sherif&fontSize=56&fontColor=E5BC54&fontAlignY=38&desc=Biomedical%20Engineer%20%C2%B7%20Creator%20of%20Sahl%20Apps%20%C2%B7%20Doha%2C%20Qatar&descSize=16&descColor=E6F4EF&descAlignY=60&animation=fadeIn" width="100%" alt="Aly Sherif Header Banner" />
 
-&lt;!-- Animated Typing Tagline --&gt;
-&lt;a href=&quot;https://github.com/AliSherif1309?tab=repositories&amp;q=&amp;type=public&amp;topic=sahl-apps&quot;&gt;
-  &lt;img src=&quot;https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;duration=3200&amp;pause=1000&amp;color=E5BC54&amp;center=true&amp;vCenter=true&amp;multiline=false&amp;repeat=true&amp;width=720&amp;height=42&amp;lines=Building+Sahl+Apps+%E2%80%94+18+Ad-Free+Android+Utilities;Biomedical+Field+Service+Engineer+in+Doha%2C+Qatar;Emerald+%26+Gold+%C2%B7+Bilingual+EN+%2F+AR+%C2%B7+Offline-First;Direct+Signed+Releases+via+GitHub+%26+Obtainium&quot; alt=&quot;Typing SVG&quot; /&gt;
-&lt;/a&gt;
+<!-- Animated Typing Tagline -->
+<a href="https://github.com/AliSherif1309?tab=repositories&q=&type=public&topic=sahl-apps">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=E5BC54&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=42&lines=Building+Sahl+Apps+%E2%80%94+18+Ad-Free+Android+Utilities;Biomedical+Field+Service+Engineer+in+Doha%2C+Qatar;Emerald+%26+Gold+%C2%B7+Bilingual+EN+%2F+AR+%C2%B7+Offline-First;Direct+Signed+Releases+via+GitHub+%26+Obtainium" alt="Typing SVG" />
+</a>
 
-&lt;br /&gt;
+<br />
 
-&lt;!-- Action &amp; Social Pill Badges --&gt;
-[Portfolio](https://www.google.com/search?q=https%3A%2F%2Falisherif1309.github.io%2Falisherif.github.io%2F)
-[LinkedIn](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Faly-adel-sherif%2F)
-[](mailto:alysherif1309@gmail.com)
-[Sahl Apps](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FAliSherif1309%3Ftab%3Drepositories%26q%3D%26type%3Dpublic%26topic%3Dsahl-apps)
+<!-- Action & Social Pill Badges -->
+<a href="https://alisherif1309.github.io/alisherif.github.io/"><strong>Portfolio</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/aly-adel-sherif/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp; <a href="mailto:alysherif1309@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp; <a href="https://github.com/AliSherif1309?tab=repositories&q=&type=public&topic=sahl-apps"><strong>Sahl Apps</strong></a>
 
 
-&lt;/div&gt;
+</div>
 
 ---
 
@@ -32,16 +29,16 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 
 ## Live GitHub Analytics
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;img height=&quot;175&quot; src=&quot;https://github-readme-stats.vercel.app/api?username=AliSherif1309&amp;show_icons=true&amp;count_private=true&amp;bg_color=091E18&amp;title_color=E5BC54&amp;icon_color=E5BC54&amp;text_color=E6F4EF&amp;border_color=0B5D4B&amp;border_radius=12&quot; alt=&quot;Aly Sherif GitHub Stats&quot; /&gt;
-&lt;img height=&quot;175&quot; src=&quot;https://github-readme-stats.vercel.app/api/top-langs/?username=AliSherif1309&amp;layout=compact&amp;langs_count=6&amp;bg_color=091E18&amp;title_color=E5BC54&amp;text_color=E6F4EF&amp;border_color=0B5D4B&amp;border_radius=12&quot; alt=&quot;Top Languages&quot; /&gt;
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=AliSherif1309&show_icons=true&count_private=true&bg_color=091E18&title_color=E5BC54&icon_color=E5BC54&text_color=E6F4EF&border_color=0B5D4B&border_radius=12" alt="Aly Sherif GitHub Stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliSherif1309&layout=compact&langs_count=6&bg_color=091E18&title_color=E5BC54&text_color=E6F4EF&border_color=0B5D4B&border_radius=12" alt="Top Languages" />
 
-&lt;br /&gt;
+<br />
 
-&lt;img src=&quot;https://streak-stats.demolab.com?user=AliSherif1309&amp;theme=dark&amp;background=091E18&amp;border=0B5D4B&amp;border_radius=12&amp;ring=E5BC54&amp;fire=E5BC54&amp;currStreakNum=E6F4EF&amp;sideNums=E6F4EF&amp;currStreakLabel=E5BC54&amp;sideLabels=E5BC54&amp;dates=9BC4B7&quot; alt=&quot;GitHub Streak&quot; /&gt;
+<img src="https://streak-stats.demolab.com?user=AliSherif1309&theme=dark&background=091E18&border=0B5D4B&border_radius=12&ring=E5BC54&fire=E5BC54&currStreakNum=E6F4EF&sideNums=E6F4EF&currStreakLabel=E5BC54&sideLabels=E5BC54&dates=9BC4B7" alt="GitHub Streak" />
 
-&lt;/div&gt;
+</div>
 
 ---
 
@@ -49,8 +46,8 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 
 > **Zero ads · Offline-first · Native Arabic & English · Unified Emerald & Gold design**
 
-&lt;details open&gt;
-&lt;summary&gt;&lt;strong&gt;Islamic &amp; Daily Essentials (4 apps)&lt;/strong&gt;&lt;/summary&gt;
+<details open>
+<summary><strong>Islamic & Daily Essentials (4 apps)</strong></summary>
 
 | App | What it does | Stack |
 | :--- | :--- | :--- |
@@ -59,10 +56,10 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 | [**SahlHome**](https://github.com/AliSherif1309/SahlHome) | Emerald & gold Islamic home screen widgets, 4K wallpapers & themed icons | `Kotlin` `Android` |
 | [**SahlMaps**](https://github.com/AliSherif1309/SahlMaps) | Bilingual Android & Android Auto navigation with live traffic | `Kotlin` `Android Auto` |
 
-&lt;/details&gt;
+</details>
 
-&lt;details open&gt;
-&lt;summary&gt;&lt;strong&gt;Communication &amp; Phone (4 apps)&lt;/strong&gt;&lt;/summary&gt;
+<details open>
+<summary><strong>Communication & Phone (4 apps)</strong></summary>
 
 | App | What it does | Stack |
 | :--- | :--- | :--- |
@@ -71,10 +68,10 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 | [**SahlContacts**](https://github.com/AliSherif1309/SahlContacts) | Fast, ad-free contacts with Arabic-smart search, vault & favorites widget | `Kotlin` `Android` |
 | [**SahlVoice**](https://github.com/AliSherif1309/SahlVoice) | Voice keyboard for mixed Arabic & English dictation with Gemini and Groq | `Kotlin` `Gemini` |
 
-&lt;/details&gt;
+</details>
 
-&lt;details&gt;
-&lt;summary&gt;&lt;strong&gt;Productivity &amp; Utilities (4 apps)&lt;/strong&gt;&lt;/summary&gt;
+<details>
+<summary><strong>Productivity & Utilities (4 apps)</strong></summary>
 
 | App | What it does | Stack |
 | :--- | :--- | :--- |
@@ -83,10 +80,10 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 | [**SahlPDF**](https://github.com/AliSherif1309/SahlPDF) | Fast, clean, offline PDF reader | `Kotlin` `Offline-First` |
 | [**SahlTools**](https://github.com/AliSherif1309/SahlTools) | Everyday phone utilities, Quick Settings tiles, link safety & Sahl Search | `Kotlin` `C` |
 
-&lt;/details&gt;
+</details>
 
-&lt;details&gt;
-&lt;summary&gt;&lt;strong&gt;Media, Files &amp; Sync (4 apps)&lt;/strong&gt;&lt;/summary&gt;
+<details>
+<summary><strong>Media, Files & Sync (4 apps)</strong></summary>
 
 | App | What it does | Stack |
 | :--- | :--- | :--- |
@@ -95,17 +92,17 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 | [**SahlFiles**](https://github.com/AliSherif1309/SahlFiles) | Clean, ad-free file manager for Android | `Kotlin` `Android` |
 | [**SahlSync**](https://github.com/AliSherif1309/SahlSync) | Private folder backup & sync for OneDrive and local Wi-Fi | `Java` `OneDrive` |
 
-&lt;/details&gt;
+</details>
 
-&lt;details&gt;
-&lt;summary&gt;&lt;strong&gt;Family &amp; Living Room (2 apps)&lt;/strong&gt;&lt;/summary&gt;
+<details>
+<summary><strong>Family & Living Room (2 apps)</strong></summary>
 
 | App | What it does | Stack |
 | :--- | :--- | :--- |
 | [**SahlKids**](https://github.com/AliSherif1309/SahlKids) | Offline-only toddler-safe locked home playground | `Kotlin` `Android` |
 | [**SahlTV-Launcher**](https://github.com/AliSherif1309/SahlTV-Launcher) | Calm, ad-free Android TV home screen with prayer times & phone remote | `Kotlin` `Android TV` |
 
-&lt;/details&gt;
+</details>
 
 ---
 
@@ -113,39 +110,39 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 
 | Project | What it does |
 | :--- | :--- |
-| [BME Document Navigator](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FAliSherif1309%2FBME-Document-Navigator) | Desktop library for indexing, searching, and reading equipment manuals and technical documents. |
-| [BME Toolkit](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FAliSherif1309%2Fbme-toolkit) · [Launch Web App](https://www.google.com/search?q=https%3A%2F%2Falisherif1309.github.io%2Fbme-toolkit%2F) | Root-cause analysis tools, interactive books, and learning games for biomedical equipment engineers. |
+| [BME Document Navigator](https://github.com/AliSherif1309/BME-Document-Navigator) | Desktop library for indexing, searching, and reading equipment manuals and technical documents. |
+| [BME Toolkit](https://github.com/AliSherif1309/bme-toolkit) · [Launch Web App](https://alisherif1309.github.io/bme-toolkit/) | Root-cause analysis tools, interactive books, and learning games for biomedical equipment engineers. |
 
 ---
 
 ## Tech Stack & AI Contributors
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;img src=&quot;https://skillicons.dev/icons?i=kotlin,java,androidstudio,python,powershell,git,github,vscode&amp;theme=dark&quot; alt=&quot;Tech Stack Icons&quot; /&gt;
+<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,python,powershell,git,github,vscode&theme=dark" alt="Tech Stack Icons" />
 
-&lt;br /&gt;&lt;br /&gt;
+<br /><br />
 
-&lt;sub&gt;Built with the help of AI contributors: &lt;strong&gt;Claude (Anthropic)&lt;/strong&gt; · &lt;strong&gt;ChatGPT / Codex (OpenAI)&lt;/strong&gt; · &lt;strong&gt;Gemini (Google)&lt;/strong&gt;&lt;/sub&gt;
+<sub>Built with the help of AI contributors: <strong>Claude (Anthropic)</strong> · <strong>ChatGPT / Codex (OpenAI)</strong> · <strong>Gemini (Google)</strong></sub>
 
-&lt;/div&gt;
+</div>
 
 ---
 
 ## Recently Updated Public Projects
 
-&lt;!-- RECENT-PROJECTS:START --&gt;
+<!-- RECENT-PROJECTS:START -->
 | Project | Latest push (UTC) |
 | --- | --- |
 | [SahlTV-Launcher](https://github.com/AliSherif1309/SahlTV-Launcher) — Sahl TV - a fast, ad-free home screen \(launcher\) for Android TV / Mi TV | 2026-11-15 |
-| [TrueQibla-Android](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FAliSherif1309%2FTrueQibla-Android) — True Qibla - Android Qibla compass that checks itself for magnetic interference | 2026-11-14 |
-| [Aly\_ASTE\_Forms](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FAliSherif1309%2FAly_ASTE_Forms) | 2026-11-14 |
-| [ppt-channel-files](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FAliSherif1309%2Fppt-channel-files) | 2026-11-14 |
-| [aly\_WA\_support](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FAliSherif1309%2Faly_WA_support) | 2026-11-14 |
-&lt;!-- RECENT-PROJECTS:END --&gt;
+| [TrueQibla-Android](https://github.com/AliSherif1309/TrueQibla-Android) — True Qibla - Android Qibla compass that checks itself for magnetic interference | 2026-11-14 |
+| [Aly\_ASTE\_Forms](https://github.com/AliSherif1309/Aly_ASTE_Forms) | 2026-11-14 |
+| [ppt-channel-files](https://github.com/AliSherif1309/ppt-channel-files) | 2026-11-14 |
+| [aly\_WA\_support](https://github.com/AliSherif1309/aly_WA_support) | 2026-11-14 |
+<!-- RECENT-PROJECTS:END -->
 
-&lt;sub&gt;This section refreshes automatically from public GitHub repository activity.&lt;/sub&gt;
+<sub>This section refreshes automatically from public GitHub repository activity.</sub>
 
-&lt;div align=&quot;center&quot;&gt;
-  &lt;img src=&quot;https://capsule-render.vercel.app/api?type=waving&amp;color=0:091E18,50:0B5D4B,100:071612&amp;height=110&amp;section=footer&quot; width=&quot;100%&quot; alt=&quot;Footer Wave&quot; /&gt;
-&lt;/div&gt;
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:091E18,50:0B5D4B,100:071612&height=110&section=footer" width="100%" alt="Footer Wave" />
+</div>
