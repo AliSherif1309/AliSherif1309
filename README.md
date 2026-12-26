@@ -32,7 +32,7 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 <!-- SAHL-METRICS:START -->
 | Sahl Apps Suite | Public Projects | Total Stars | Latest Active Repo | Auto-Synced (UTC) |
 | :---: | :---: | :---: | :---: | :---: |
-| **19 apps** | **22 repos** | **3** | [**SahlTools**](https://github.com/AliSherif1309/SahlTools) (`2026-12-25`) | `2026-12-25` |
+| **25 apps** | **28 repos** | **3** | [**SahlMaps**](https://github.com/AliSherif1309/SahlMaps) (`2026-12-26`) | `2026-12-26` |
 <!-- SAHL-METRICS:END -->
 
 ---
@@ -165,12 +165,12 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 <!-- RECENT-PROJECTS:START -->
 | Project | Language | Latest Push (UTC) |
 | :--- | :---: | :---: |
-| [**SahlTools**](https://github.com/AliSherif1309/SahlTools) — Sahl Tools · سهل للأدوات — Everyday phone utilities, Quick Settings tiles, link safety & Sahl Search. Part of the… | `C` | `2026-12-25` |
-| [**SahlBookmarks**](https://github.com/AliSherif1309/SahlBookmarks) — A lightweight, offline-first Share-to-Save inbox for Android in Arabic and English. | `Kotlin` | `2026-12-25` |
-| [**SahlNotes**](https://github.com/AliSherif1309/SahlNotes) — Offline-first, dark-emerald Google Keep alternative for Android (Sahl Apps) | `Kotlin` | `2026-12-25` |
-| [**SahlMessages**](https://github.com/AliSherif1309/SahlMessages) — Sahl Messages · سهل للرسائل — Calm, ad-free SMS & messaging app in Arabic and English. Part of the Sahl Apps… | `Kotlin` | `2026-12-25` |
-| [**SahlVoice**](https://github.com/AliSherif1309/SahlVoice) — A calm, ad-free voice keyboard for mixed Arabic and English dictation with Gemini and Groq. | `Kotlin` | `2026-12-25` |
-| [**SahlTasks**](https://github.com/AliSherif1309/SahlTasks) — A calm, offline, ad-free task and habit manager for Android in Arabic and English. | `Kotlin` | `2026-12-25` |
+| [**SahlMaps**](https://github.com/AliSherif1309/SahlMaps) — Sahl Maps (خرائط سهل) — Calm, ad-free, bilingual Arabic & English Android + Android Auto navigation app with live… | `Kotlin` | `2026-12-26` |
+| [**SahlFiles**](https://github.com/AliSherif1309/SahlFiles) — Sahl Files · سهل للملفات — Clean, ad-free file manager for Android. Part of the Sahl Apps family. | `Kotlin` | `2026-12-26` |
+| [**SahlTools**](https://github.com/AliSherif1309/SahlTools) — Sahl Tools · سهل للأدوات — Everyday phone utilities, Quick Settings tiles, link safety & Sahl Search. Part of the… | `C` | `2026-12-26` |
+| [**SahlVoice**](https://github.com/AliSherif1309/SahlVoice) — A calm, ad-free voice keyboard for mixed Arabic and English dictation with Gemini and Groq. | `Kotlin` | `2026-12-26` |
+| [**SahlPDF**](https://github.com/AliSherif1309/SahlPDF) — Sahl PDF · سهل PDF — Fast, clean, offline PDF reader in Arabic and English. Part of the Sahl Apps family. | `Kotlin` | `2026-12-26` |
+| [**SahlPhone**](https://github.com/AliSherif1309/SahlPhone) — Sahl Phone · سهل للهاتف — Calm bilingual dialer, call screen & smart T9 search. Part of the Sahl Apps family. | `Kotlin` | `2026-12-26` |
 <!-- RECENT-PROJECTS:END -->
 
 <sub>This section refreshes automatically from public GitHub repository activity.</sub>
