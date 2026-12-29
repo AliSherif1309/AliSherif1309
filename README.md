@@ -32,7 +32,7 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 <!-- SAHL-METRICS:START -->
 | Sahl Apps Suite | Public Projects | Total Stars | Latest Active Repo | Auto-Synced (UTC) |
 | :---: | :---: | :---: | :---: | :---: |
-| **25 apps** | **28 repos** | **3** | [**SahlMaps**](https://github.com/AliSherif1309/SahlMaps) (`2026-12-28`) | `2026-12-28` |
+| **25 apps** | **28 repos** | **3** | [**SahlMaps**](https://github.com/AliSherif1309/SahlMaps) (`2026-12-29`) | `2026-12-29` |
 <!-- SAHL-METRICS:END -->
 
 ---
@@ -165,7 +165,7 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 <!-- RECENT-PROJECTS:START -->
 | Project | Language | Latest Push (UTC) |
 | :--- | :---: | :---: |
-| [**SahlMaps**](https://github.com/AliSherif1309/SahlMaps) — Sahl Maps (خرائط سهل) — Calm, ad-free, bilingual Arabic & English Android + Android Auto navigation app with live… | `Kotlin` | `2026-12-28` |
+| [**SahlMaps**](https://github.com/AliSherif1309/SahlMaps) — Sahl Maps (خرائط سهل) — Calm, ad-free, bilingual Arabic & English Android + Android Auto navigation app with live… | `Kotlin` | `2026-12-29` |
 | [**SahlQibla**](https://github.com/AliSherif1309/SahlQibla) — Sahl Qibla · سهل للقبلة — Calm offline Qibla compass that checks itself for magnetic interference. Part of the… | `Kotlin` | `2026-12-27` |
 | [**SahlTasks**](https://github.com/AliSherif1309/SahlTasks) — A calm, offline, ad-free task and habit manager for Android in Arabic and English. | `Kotlin` | `2026-12-27` |
 | [**SahlBookmarks**](https://github.com/AliSherif1309/SahlBookmarks) — A lightweight, offline-first Share-to-Save inbox for Android in Arabic and English. | `Kotlin` | `2026-12-27` |
