@@ -32,7 +32,7 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 <!-- SAHL-METRICS:START -->
 | Sahl Apps Suite | Public Projects | Total Stars | Latest Active Repo | Auto-Synced (UTC) |
 | :---: | :---: | :---: | :---: | :---: |
-| **25 apps** | **28 repos** | **3** | [**SahlVoice**](https://github.com/AliSherif1309/SahlVoice) (`2026-12-30`) | `2026-12-30` |
+| **26 apps** | **29 repos** | **3** | [**SahlNotes**](https://github.com/AliSherif1309/SahlNotes) (`2026-12-31`) | `2026-12-31` |
 <!-- SAHL-METRICS:END -->
 
 ---
@@ -165,12 +165,12 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 <!-- RECENT-PROJECTS:START -->
 | Project | Language | Latest Push (UTC) |
 | :--- | :---: | :---: |
+| [**SahlNotes**](https://github.com/AliSherif1309/SahlNotes) — Offline-first, dark-emerald Google Keep alternative for Android (Sahl Apps) | `Kotlin` | `2026-12-31` |
+| [**SahlHub**](https://github.com/AliSherif1309/SahlHub) — Sahl Hub · سهل هب — Official lightweight updater & catalog for verified Sahl Android apps with SHA-256 &… | `Kotlin` | `2026-12-31` |
+| [**SahlAdhan**](https://github.com/AliSherif1309/SahlAdhan) — Sahl Adhan · سهل للأذان — Accurate offline prayer times, adhan alerts & home screen widgets in Arabic and English… | `Kotlin` | `2026-12-31` |
+| [**SahlCalendar**](https://github.com/AliSherif1309/SahlCalendar) — Sahl Calendar · تقويم سهل — Dual Gregorian & Hijri (Umm al-Qura) calendar with CalendarContract sync & Islamic… | `Kotlin` | `2026-12-31` |
+| [**SahlRenew**](https://github.com/AliSherif1309/SahlRenew) | `Kotlin` | `2026-12-30` |
 | [**SahlVoice**](https://github.com/AliSherif1309/SahlVoice) — A calm, ad-free voice keyboard for mixed Arabic and English dictation with Gemini and Groq. | `Kotlin` | `2026-12-30` |
-| [**SahlQibla**](https://github.com/AliSherif1309/SahlQibla) — Sahl Qibla · سهل للقبلة — Calm offline Qibla compass that checks itself for magnetic interference. Part of the… | `Kotlin` | `2026-12-29` |
-| [**SahlMaps**](https://github.com/AliSherif1309/SahlMaps) — Sahl Maps (خرائط سهل) — Calm, ad-free, bilingual Arabic & English Android + Android Auto navigation app with live… | `Kotlin` | `2026-12-29` |
-| [**SahlTasks**](https://github.com/AliSherif1309/SahlTasks) — A calm, offline, ad-free task and habit manager for Android in Arabic and English. | `Kotlin` | `2026-12-27` |
-| [**SahlBookmarks**](https://github.com/AliSherif1309/SahlBookmarks) — A lightweight, offline-first Share-to-Save inbox for Android in Arabic and English. | `Kotlin` | `2026-12-27` |
-| [**SahlHub**](https://github.com/AliSherif1309/SahlHub) — Sahl Hub · سهل هب — Official lightweight updater & catalog for verified Sahl Android apps with SHA-256 &… | `Kotlin` | `2026-12-27` |
 <!-- RECENT-PROJECTS:END -->
 
 <sub>This section refreshes automatically from public GitHub repository activity.</sub>
