@@ -32,7 +32,7 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 <!-- SAHL-METRICS:START -->
 | Sahl Apps Suite | Public Projects | Total Stars | Latest Active Repo | Auto-Synced (UTC) |
 | :---: | :---: | :---: | :---: | :---: |
-| **26 apps** | **29 repos** | **3** | [**SahlClock**](https://github.com/AliSherif1309/SahlClock) (`2027-01-01`) | `2027-01-01` |
+| **27 apps** | **30 repos** | **3** | [**SahlTools**](https://github.com/AliSherif1309/SahlTools) (`2027-01-02`) | `2027-01-02` |
 <!-- SAHL-METRICS:END -->
 
 ---
@@ -165,12 +165,12 @@ I'm a **Biomedical Field Service Engineer** based in **Doha, Qatar**, specializi
 <!-- RECENT-PROJECTS:START -->
 | Project | Language | Latest Push (UTC) |
 | :--- | :---: | :---: |
-| [**SahlClock**](https://github.com/AliSherif1309/SahlClock) — Sahl Clock · ساعة سهل — Calm, offline-first, ad-free clock, alarms, Fajr prayer-linked alarms, world time… | `Kotlin` | `2027-01-01` |
-| [**SahlMaps**](https://github.com/AliSherif1309/SahlMaps) — Sahl Maps (خرائط سهل) — Calm, ad-free, bilingual Arabic & English Android + Android Auto navigation app with live… | `Kotlin` | `2027-01-01` |
-| [**SahlSync**](https://github.com/AliSherif1309/SahlSync) — Sahl Sync · سهل للمزامنة — Private Android folder backup & sync for OneDrive and local Wi-Fi. Part of the Sahl… | `Java` | `2027-01-01` |
-| [**SahlWeather**](https://github.com/AliSherif1309/SahlWeather) — Sahl Weather · سهل للطقس — Offline-cached, ad-free weather, Gulf dust & air quality app powered by Open-Meteo… | `Kotlin` | `2027-01-01` |
-| [**SahlCalc**](https://github.com/AliSherif1309/SahlCalc) — Sahl Calc · سهل حاسبة — Zero-permission, offline-first, ad-free scientific calculator, unit converter & percentage… | `Kotlin` | `2027-01-01` |
-| [**SahlTasks**](https://github.com/AliSherif1309/SahlTasks) — A calm, offline, ad-free task and habit manager for Android in Arabic and English. | `Kotlin` | `2026-12-31` |
+| [**SahlTools**](https://github.com/AliSherif1309/SahlTools) — Sahl Tools · سهل للأدوات — Everyday phone utilities, Quick Settings tiles, link safety & Sahl Search. Part of the… | `C` | `2027-01-02` |
+| [**SahlVoice**](https://github.com/AliSherif1309/SahlVoice) — A calm, ad-free voice keyboard for mixed Arabic and English dictation with Gemini and Groq. | `Kotlin` | `2027-01-02` |
+| [**SahlNotes**](https://github.com/AliSherif1309/SahlNotes) — Offline-first, dark-emerald Google Keep alternative for Android (Sahl Apps) | `Kotlin` | `2027-01-02` |
+| [**SahlManuals**](https://github.com/AliSherif1309/SahlManuals) — Sahl Manuals · سهل للأدلة — Calm, offline HTML5 service manual & Servicing Center viewer in Arabic and English… | `Kotlin` | `2027-01-02` |
+| [**SahlSync**](https://github.com/AliSherif1309/SahlSync) — Sahl Sync · سهل للمزامنة — Private Android folder backup & sync for OneDrive and local Wi-Fi. Part of the Sahl… | `Java` | `2027-01-02` |
+| [**SahlWeather**](https://github.com/AliSherif1309/SahlWeather) — Sahl Weather · سهل للطقس — Offline-cached, ad-free weather, Gulf dust & air quality app powered by Open-Meteo… | `Kotlin` | `2027-01-02` |
 <!-- RECENT-PROJECTS:END -->
 
 <sub>This section refreshes automatically from public GitHub repository activity.</sub>
